@@ -38,7 +38,9 @@ Every entry names at least one mistake. Some are mine. Some are the AI's. A few 
 
 ## Chapters
 
-New entries appear here each Tuesday, starting December 1.
+- [Chapter 1. Day one (March 2026)](chapter-01)
+
+New entries appear here each Tuesday.
 
 ## Contact
 
