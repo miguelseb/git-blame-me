@@ -22,7 +22,7 @@ Every entry answers the same seven questions:
 2. What did I do?
 3. What went wrong?
 4. What did I change?
-5. What would I tell another executive building with AI?
+5. What would I tell another non-coder building with AI?
 6. Under the hood: which tools and models, why those, what I researched first, and what I learned.
 7. The check I added: what now stops the same mistake from happening again?
 
