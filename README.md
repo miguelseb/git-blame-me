@@ -41,6 +41,7 @@ Every entry names at least one mistake. Some are mine. Some are the AI's. A few 
 - [Chapter 1. Day one (March 2026)](chapter-01)
 - [Chapter 2. Encoding an expert (April to July 2026)](chapter-02)
 - [Chapter 3. Making it real (July 2026)](chapter-03)
+- [Chapter 4. A new computer and an old key (August to October 2026)](chapter-04)
 
 New entries appear here each Tuesday.
 
